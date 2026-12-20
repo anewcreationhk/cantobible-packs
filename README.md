@@ -3,7 +3,7 @@
 The Bible versions readers can download in [CantoBible](https://app.cantobible.org), one file per version.
 They are hosted here once, so the app's own website does not store a copy with every update.
 
-Every file is a free Bible text: public domain or a Creative Commons licence that allows sharing and offline use.
+Every file is a free Bible text: public domain or a licence that allows sharing and offline use.
 Wording is unchanged from the publisher; the files are reformatted into books, chapters and verses for the app.
 Where a licence asks for credit, it is listed below and shown in the app.
 
